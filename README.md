@@ -1,0 +1,2 @@
+# ecom-mini
+templates
